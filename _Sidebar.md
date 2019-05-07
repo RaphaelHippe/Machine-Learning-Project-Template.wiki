@@ -1,4 +1,4 @@
-* [Home](https://github.com/RaphaelHippe/Machine-Learning-Project-Template/wiki/Home)
+* [Home](https://github.com/RaphaelHippe/Machine-Learning-Project-Template/wiki)
 * [Getting Started](https://github.com/RaphaelHippe/Machine-Learning-Project-Template/wiki/Getting-Started)
 * [Philosophy](https://github.com/RaphaelHippe/Machine-Learning-Project-Template/wiki/Philosophy)
 * [Data Understanding](https://github.com/RaphaelHippe/Machine-Learning-Project-Template/wiki/Data-Understanding)
